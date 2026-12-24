@@ -16,7 +16,7 @@ It pairs two live-synced views in the same browser:
 ```
 npm install
 npm run dev# Starts local server at http://localhost:3000
-npm test# Runs simulation engine and checkout-rule unit tests
+npm test # Runs simulation engine and checkout-rule unit tests
 npm run build# Verifies production build
 ```
 
@@ -62,7 +62,3 @@ Open `/dashboard` and `/store/products` side by side in two tabs of the same bro
 | **`src/lib/sharedState.ts`** | Cross-tab state synchronization via `localStorage` |
 | **`src/components/dashboard`** | Merchant Agentic Dashboard (`RAY Offers Lens`) and WhatsApp approval preview |
 | **`src/components/store`** | Stryde Athletics storefront and Magic Checkout simulation |
-
-Project Structure
-
-**Export to Sheets**
